@@ -1,0 +1,5 @@
+scrapling[fetchers]
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
